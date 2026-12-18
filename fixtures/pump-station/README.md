@@ -2,7 +2,7 @@
 
 [scene.json](scene.json) 用一台泵和一根出水管验证 Studio 和 Viewer 的场景读写。实例 `pump-1` 使用资产 `demo-pump` 的第 2 次修订。出水管 `pipe-1` 的起点引用这台泵的 `outlet`，终点是固定坐标。设备键 `P01` 来自绑定条件，改显示名不会改变匹配。
 
-此目录只含合成的场景文档，放在 `fixtures/` 下，不会进入应用的项目列表。尺寸和坐标仅供测试。运行解析测试无需 GLB、外部规范文件或数据源。若要打包验证，需另备本地 `models/demo-pump/model.glb` 和场景的 `meta.json`。
+此目录只含合成的场景文档，放在 `fixtures/` 下，不会进入应用的项目列表。尺寸和坐标仅供测试。运行解析测试无需 GLB、外部规范文件或数据源。若要打包验证，需另备本地 `models/demo-pump/model.glb`。将样例复制为 `scenes/pump-station/scene.3.json`，在同目录创建 `meta.json`，其中 `id` 为 `pump-station`，`name` 取文档的 `project`，`revision` 为 3，`twinCount` 为 2。
 
 ## 文件约定
 

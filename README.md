@@ -6,14 +6,16 @@ Insight 数字孪生平台的**共享数据根**：跨应用共享的模型资�
 
 ```
 models/{id}/          # 模型四件套：{id}.glb / {id}.png / {id}.sculta / meta.json
-scenes/{id}/          # 场景文件 meta.json、scene.json，由 Studio 编辑生成
+scenes/{id}/          # meta.json 指向当前的 scene.<revision>.json
 fixtures/             # 跨端读写测试样例，不进入应用项目列表
 dataspecs/{id}/       # 数据规范：spec.json（字段模式/枚举）
 ```
 
 应用解析顺序：各自 `config.yaml` 显式 `dataRoot` → 从可执行文件目录/工作目录向上查找 `insight-data/`。
 
-## 场景文档（scene.json）
+## 场景文档
+
+Studio 在同一场景目录内先写完 `scene.<revision>.json`，再替换 `meta.json` 以激活修订。两端按 `meta.json` 中的 `id` 和 `revision` 读取，保留的历史修订和未激活文件不会参与选择。`.iscene` 包只带生效修订，包内文件名固定为 `scene.json`。
 
 [泵站最小工程与字段约定](fixtures/pump-station/README.md) 说明 SceneDoc 1.1 的资产、锚点、组件、镜头与数据绑定，以及两端的复测方法。Studio 和 Viewer 只接受 SceneDoc 1.1。
 
