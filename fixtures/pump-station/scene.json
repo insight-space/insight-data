@@ -1,0 +1,48 @@
+{
+  "version": "1.1",
+  "project": "泵站最小样例",
+  "revision": 3,
+  "unit": "m",
+  "camera": { "position": [4, 3, 6], "target": [1, 0.5, 0], "fov": 45 },
+  "assets": [
+    {
+      "id": "demo-pump",
+      "revision": 2,
+      "anchors": [
+        { "id": "outlet", "position": [0.4, 0.6, 0], "direction": [1, 0, 0] },
+        { "id": "label", "position": [0, 1, 0], "direction": [0, 1, 0] }
+      ]
+    }
+  ],
+  "specs": [
+    { "id": "pump-state", "revision": 1, "fields": ["time", "deviceId", "state", "flow"] }
+  ],
+  "twins": [
+    {
+      "id": "pump-1",
+      "component": "model",
+      "type": "pump",
+      "name": "一号泵",
+      "assetId": "demo-pump",
+      "transform": { "p": [0, 0, 0], "r": [0, 0, 0], "s": [1, 1, 1] },
+      "bindings": [
+        { "spec": "pump-state", "role": "station", "when": { "field": "deviceId", "op": "eq", "value": "P01" } }
+      ]
+    },
+    {
+      "id": "pipe-1",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "出水管",
+      "transform": { "p": [0, 0, 0], "r": [0, 0, 0], "s": [1, 1, 1] },
+      "start": { "twinId": "pump-1", "anchorId": "outlet" },
+      "pipe": {
+        "points": [[0.4, 0.6, 0], [2, 0.6, 0]],
+        "radius": 0.05,
+        "speed": 1,
+        "period": 0.5,
+        "color": "#33ccff"
+      }
+    }
+  ]
+}
