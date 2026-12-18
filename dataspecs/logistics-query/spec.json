@@ -7,11 +7,18 @@
     "type": "log-replay",
     "note": "平台运行时文本日志（.log，按行重建查询完成/失败事件并按 trace 聚合渠道）或 CSV/TSV/JSONL 导出"
   },
+  "replay": {
+    "mode": "event",
+    "timeField": "time",
+    "timeFormat": "unix_s",
+    "timeZone": "Asia/Shanghai",
+    "businessKey": "queryNo"
+  },
   "fields": [
-    { "key": "time", "label": "时间", "type": "number", "unit": "unix秒" },
-    { "key": "queryNo", "label": "运单编号", "type": "string" },
+    { "key": "time", "required": true, "label": "时间", "type": "number", "unit": "unix秒" },
+    { "key": "queryNo", "required": true, "label": "运单编号", "type": "string" },
     {
-      "key": "channel",
+      "key": "channel", "required": true,
       "label": "上游渠道",
       "type": "enum",
       "values": [
@@ -23,7 +30,7 @@
       ]
     },
     {
-      "key": "product",
+      "key": "product", "required": true,
       "label": "产品",
       "type": "enum",
       "values": [
@@ -35,9 +42,9 @@
         { "value": "LABEL_PRINT", "label": "电子面单" }
       ]
     },
-    { "key": "cacheHit", "label": "缓存命中", "type": "bool" },
+    { "key": "cacheHit", "required": true, "label": "缓存命中", "type": "bool" },
     {
-      "key": "status",
+      "key": "status", "required": true,
       "label": "状态",
       "type": "enum",
       "values": [
@@ -47,8 +54,8 @@
         { "value": "PENDING", "label": "处理中" }
       ]
     },
-    { "key": "responseTime", "label": "响应耗时", "type": "number", "unit": "ms" },
-    { "key": "amount", "label": "扣费金额", "type": "number", "unit": "元" },
-    { "key": "customerId", "label": "客户ID", "type": "number" }
+    { "key": "responseTime", "required": true, "label": "响应耗时", "type": "number", "unit": "ms" },
+    { "key": "amount", "required": true, "label": "扣费金额", "type": "number", "unit": "元" },
+    { "key": "customerId", "required": true, "label": "客户ID", "type": "number" }
   ]
 }
