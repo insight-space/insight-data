@@ -15,7 +15,7 @@ dataspecs/{id}/       # 数据规范：spec.json（字段模式/枚举）
 
 ## 场景文档（scene.json）
 
-[泵站最小工程与字段约定](fixtures/pump-station/README.md) 说明 SceneDoc 1.1 的资产、锚点、组件、镜头与数据绑定，以及两端的复测方法。旧版 1.0 工程保留原格式。
+[泵站最小工程与字段约定](fixtures/pump-station/README.md) 说明 SceneDoc 1.1 的资产、锚点、组件、镜头与数据绑定，以及两端的复测方法。Studio 和 Viewer 只接受 SceneDoc 1.1。
 
 ## 数据规范（spec.json）
 
