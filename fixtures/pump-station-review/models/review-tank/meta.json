@@ -1,0 +1,72 @@
+{
+  "id": "review-tank",
+  "source": "template",
+  "template": "tank",
+  "revision": 1,
+  "glb": "model.glb",
+  "anchors": [
+    {
+      "id": "inlet",
+      "position": [
+        -1.3799999952316284,
+        3.159999966621399,
+        0
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "outlet",
+      "position": [
+        1.3799999952316284,
+        1.240000009536743,
+        0
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "label",
+      "position": [
+        0,
+        4.5,
+        0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "check": {
+    "sha256": "811807fab71ad0eabbc19036e0dc7d39ef29c163df3e6e2b557a767cf7dadf4b",
+    "bytes": 12872,
+    "unit": "m",
+    "min": [
+      -1.3799999952316284,
+      0,
+      -1.2000000476837158
+    ],
+    "max": [
+      1.3799999952316284,
+      4.5,
+      1.2000000476837158
+    ],
+    "size": [
+      2.759999990463257,
+      4.5,
+      2.4000000953674316
+    ],
+    "triangles": 472,
+    "meshes": 2,
+    "materials": 2,
+    "textures": 0
+  }
+}

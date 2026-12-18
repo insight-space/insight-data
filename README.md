@@ -19,6 +19,8 @@ Studio 在同一场景目录内先写完 `scene.<revision>.json`，再替换 `me
 
 [泵站最小工程与字段约定](fixtures/pump-station/README.md) 说明 SceneDoc 1.1 的资产、锚点、组件、镜头与数据绑定，以及两端的复测方法。Studio 和 Viewer 只接受 SceneDoc 1.1。
 
+[清水泵站静态评审样板](fixtures/pump-station-review/README.md) 含可直接从副本打开的双泵与三泵工程、3 个合成 GLB、规范和核对脚本。
+
 ## 数据规范（spec.json）
 
 定义事件流的字段模式与枚举（string / number / bool / enum），是模拟数据生成与日志回放/数据绑定的共同契约。样例：`dataspecs/logistics-query/spec.json`。

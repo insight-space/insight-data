@@ -1,0 +1,1405 @@
+{
+  "layers": [
+    {
+      "name": "罐区"
+    },
+    {
+      "name": "并联支路"
+    },
+    {
+      "name": "总管"
+    },
+    {
+      "name": "地面标识"
+    }
+  ],
+  "views": [
+    {
+      "name": "评审全景",
+      "camera": {
+        "position": [
+          1.1,
+          15.95,
+          12.5
+        ],
+        "target": [
+          0,
+          1.14,
+          1.78
+        ],
+        "fov": 38.5
+      }
+    },
+    {
+      "name": "总平面",
+      "camera": {
+        "position": [
+          0,
+          20,
+          1.501
+        ],
+        "target": [
+          0,
+          0,
+          1.5
+        ],
+        "fov": 46
+      }
+    }
+  ],
+  "layout": {
+    "step": 0.1,
+    "snap": true,
+    "floor": {
+      "width": 15,
+      "depth": 13,
+      "color": "#1a3144"
+    },
+    "zones": [
+      {
+        "name": "原水区",
+        "height": 0,
+        "color": "#17659a",
+        "points": [
+          [
+            -6.575,
+            0,
+            -1.625
+          ],
+          [
+            -3.425,
+            0,
+            -1.625
+          ],
+          [
+            -3.425,
+            0,
+            1.625
+          ],
+          [
+            -6.575,
+            0,
+            1.625
+          ]
+        ]
+      },
+      {
+        "name": "清水区",
+        "height": 0,
+        "color": "#177f77",
+        "points": [
+          [
+            3.425,
+            0,
+            -1.625
+          ],
+          [
+            6.575,
+            0,
+            -1.625
+          ],
+          [
+            6.575,
+            0,
+            1.625
+          ],
+          [
+            3.425,
+            0,
+            1.625
+          ]
+        ]
+      },
+      {
+        "name": "支路 01",
+        "height": 0,
+        "color": "#497993",
+        "points": [
+          [
+            -2.8,
+            0,
+            -2.2800000000000002
+          ],
+          [
+            2.8,
+            0,
+            -2.2800000000000002
+          ],
+          [
+            2.8,
+            0,
+            -0.72
+          ],
+          [
+            -2.8,
+            0,
+            -0.72
+          ]
+        ]
+      },
+      {
+        "name": "支路 02",
+        "height": 0,
+        "color": "#497993",
+        "points": [
+          [
+            -2.8,
+            0,
+            0.72
+          ],
+          [
+            2.8,
+            0,
+            0.72
+          ],
+          [
+            2.8,
+            0,
+            2.2800000000000002
+          ],
+          [
+            -2.8,
+            0,
+            2.2800000000000002
+          ]
+        ]
+      },
+      {
+        "name": "支路 03",
+        "height": 0,
+        "color": "#497993",
+        "points": [
+          [
+            -2.8,
+            0,
+            3.7199999999999998
+          ],
+          [
+            2.8,
+            0,
+            3.7199999999999998
+          ],
+          [
+            2.8,
+            0,
+            5.28
+          ],
+          [
+            -2.8,
+            0,
+            5.28
+          ]
+        ]
+      }
+    ]
+  },
+  "version": "1.1",
+  "project": "清水泵站 · 三泵扩建",
+  "revision": 1,
+  "unit": "m",
+  "camera": {
+    "position": [
+      1.1,
+      15.95,
+      12.5
+    ],
+    "target": [
+      0,
+      1.14,
+      1.78
+    ],
+    "fov": 38.5
+  },
+  "assets": [
+    {
+      "id": "review-pump",
+      "revision": 1,
+      "anchors": [
+        {
+          "id": "inlet",
+          "position": [
+            0.9150000214576721,
+            0.4400000125169754,
+            0
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "outlet",
+          "position": [
+            0.42499999701976776,
+            1.1699999570846558,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "label",
+          "position": [
+            -0.1899999976158142,
+            0.6800000071525574,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-valve",
+      "revision": 1,
+      "anchors": [
+        {
+          "id": "inlet",
+          "position": [
+            -0.41999998688697815,
+            0.3199999928474426,
+            0
+          ],
+          "direction": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "outlet",
+          "position": [
+            0.42000001668930054,
+            0.3199999928474426,
+            0
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "label",
+          "position": [
+            0,
+            1.031000018119812,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-tank",
+      "revision": 1,
+      "anchors": [
+        {
+          "id": "inlet",
+          "position": [
+            -1.3799999952316284,
+            3.159999966621399,
+            0
+          ],
+          "direction": [
+            -1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "outlet",
+          "position": [
+            1.3799999952316284,
+            1.240000009536743,
+            0
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "label",
+          "position": [
+            0,
+            4.5,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "specs": [
+    {
+      "id": "station-static",
+      "revision": 1,
+      "fields": [
+        "deviceId",
+        "flow"
+      ]
+    }
+  ],
+  "twins": [
+    {
+      "layer": "罐区",
+      "id": "T01",
+      "component": "model",
+      "type": "tank",
+      "name": "T01  原水罐",
+      "assetId": "review-tank",
+      "transform": {
+        "p": [
+          -5,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "label": {
+        "anchorId": "label",
+        "text": "T01  原水罐",
+        "offset": [
+          -0.2,
+          0.66,
+          -0.36
+        ]
+      },
+      "bindings": [
+        {
+          "spec": "station-static",
+          "role": "station",
+          "when": {
+            "field": "deviceId",
+            "op": "eq",
+            "value": "T01"
+          }
+        }
+      ]
+    },
+    {
+      "layer": "罐区",
+      "id": "T02",
+      "component": "model",
+      "type": "tank",
+      "name": "T02  清水罐",
+      "assetId": "review-tank",
+      "transform": {
+        "p": [
+          5,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "label": {
+        "anchorId": "label",
+        "text": "T02  清水罐",
+        "offset": [
+          0.2,
+          0.66,
+          -0.36
+        ]
+      },
+      "bindings": [
+        {
+          "spec": "station-static",
+          "role": "station",
+          "when": {
+            "field": "deviceId",
+            "op": "eq",
+            "value": "T02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "feed",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "原水总管",
+      "layer": "总管",
+      "transform": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "start": {
+        "twinId": "T01",
+        "anchorId": "outlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            -3.6200000047683716,
+            1.240000009536743,
+            0
+          ],
+          [
+            -3.05,
+            1.240000009536743,
+            0
+          ],
+          [
+            -3.05,
+            0.4400000125169754,
+            0
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#2dbaf4",
+        "orthogonal": true
+      }
+    },
+    {
+      "id": "return",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "清水总管",
+      "layer": "总管",
+      "transform": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "end": {
+        "twinId": "T02",
+        "anchorId": "inlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            3.05,
+            1.5799999928474426,
+            0
+          ],
+          [
+            3.05,
+            3.159999966621399,
+            0
+          ],
+          [
+            3.6200000047683716,
+            3.159999966621399,
+            0
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#4ce2b9",
+        "orthogonal": true
+      }
+    },
+    {
+      "group": "支路 01",
+      "layer": "并联支路",
+      "label": {
+        "anchorId": "label",
+        "text": "P01  泵",
+        "offset": [
+          0.03,
+          1.67,
+          0
+        ]
+      },
+      "id": "P01",
+      "component": "model",
+      "type": "pump",
+      "name": "P01  进水泵",
+      "assetId": "review-pump",
+      "transform": {
+        "p": [
+          -1.32,
+          0,
+          -1.5
+        ],
+        "r": [
+          0,
+          180,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bindings": [
+        {
+          "spec": "station-static",
+          "role": "station",
+          "when": {
+            "field": "deviceId",
+            "op": "eq",
+            "value": "P01"
+          }
+        }
+      ]
+    },
+    {
+      "group": "支路 01",
+      "layer": "并联支路",
+      "label": {
+        "anchorId": "label",
+        "text": "V01  阀",
+        "offset": [
+          0.2,
+          0.79,
+          -0.34
+        ]
+      },
+      "id": "V01",
+      "component": "model",
+      "type": "valve",
+      "name": "V01  调节阀",
+      "assetId": "review-valve",
+      "transform": {
+        "p": [
+          1.32,
+          1.26,
+          -1.5
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bindings": [
+        {
+          "spec": "station-static",
+          "role": "station",
+          "when": {
+            "field": "deviceId",
+            "op": "eq",
+            "value": "V01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "suction-1",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "进水 01",
+      "group": "支路 01",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "end": {
+        "twinId": "P01",
+        "anchorId": "inlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            -3.05,
+            0.4400000125169754,
+            0
+          ],
+          [
+            -3.05,
+            0.4400000125169754,
+            -1.5
+          ],
+          [
+            -2.2350000214576724,
+            0.4400000125169754,
+            -1.5000000000000002
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#2dbaf4",
+        "orthogonal": true
+      }
+    },
+    {
+      "id": "lift-1",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "升压 01",
+      "group": "支路 01",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "start": {
+        "twinId": "P01",
+        "anchorId": "outlet"
+      },
+      "end": {
+        "twinId": "V01",
+        "anchorId": "inlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            -1.7449999970197678,
+            1.1699999570846558,
+            -1.5
+          ],
+          [
+            -1.7449999970197678,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            0.9000000131130219,
+            1.5799999928474426,
+            -1.5
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#4ce2b9",
+        "orthogonal": true
+      }
+    },
+    {
+      "id": "out-1",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "汇流 01",
+      "group": "支路 01",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "start": {
+        "twinId": "V01",
+        "anchorId": "outlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            1.7400000166893006,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            3.05,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            3.05,
+            1.5799999928474426,
+            0
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#4ce2b9",
+        "orthogonal": true
+      }
+    },
+    {
+      "group": "支路 02",
+      "layer": "并联支路",
+      "label": {
+        "anchorId": "label",
+        "text": "P02  泵",
+        "offset": [
+          0.03,
+          1.67,
+          0
+        ]
+      },
+      "id": "P02",
+      "component": "model",
+      "type": "pump",
+      "name": "P02  进水泵",
+      "assetId": "review-pump",
+      "transform": {
+        "p": [
+          -1.32,
+          0,
+          1.5
+        ],
+        "r": [
+          0,
+          180,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bindings": [
+        {
+          "spec": "station-static",
+          "role": "station",
+          "when": {
+            "field": "deviceId",
+            "op": "eq",
+            "value": "P02"
+          }
+        }
+      ]
+    },
+    {
+      "group": "支路 02",
+      "layer": "并联支路",
+      "label": {
+        "anchorId": "label",
+        "text": "V02  阀",
+        "offset": [
+          0.2,
+          0.79,
+          -0.34
+        ]
+      },
+      "id": "V02",
+      "component": "model",
+      "type": "valve",
+      "name": "V02  调节阀",
+      "assetId": "review-valve",
+      "transform": {
+        "p": [
+          1.32,
+          1.26,
+          1.5
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bindings": [
+        {
+          "spec": "station-static",
+          "role": "station",
+          "when": {
+            "field": "deviceId",
+            "op": "eq",
+            "value": "V02"
+          }
+        }
+      ]
+    },
+    {
+      "id": "suction-2",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "进水 02",
+      "group": "支路 02",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          3
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "end": {
+        "twinId": "P02",
+        "anchorId": "inlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            -3.05,
+            0.4400000125169754,
+            -3
+          ],
+          [
+            -3.05,
+            0.4400000125169754,
+            -1.5
+          ],
+          [
+            -2.2350000214576724,
+            0.4400000125169754,
+            -1.5000000000000002
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#2dbaf4",
+        "orthogonal": true
+      }
+    },
+    {
+      "id": "lift-2",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "升压 02",
+      "group": "支路 02",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          3
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "start": {
+        "twinId": "P02",
+        "anchorId": "outlet"
+      },
+      "end": {
+        "twinId": "V02",
+        "anchorId": "inlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            -1.7449999970197678,
+            1.1699999570846558,
+            -1.5
+          ],
+          [
+            -1.7449999970197678,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            0.9000000131130219,
+            1.5799999928474426,
+            -1.5
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#4ce2b9",
+        "orthogonal": true
+      }
+    },
+    {
+      "id": "out-2",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "汇流 02",
+      "group": "支路 02",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          3
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "start": {
+        "twinId": "V02",
+        "anchorId": "outlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            1.7400000166893006,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            3.05,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            3.05,
+            1.5799999928474426,
+            -3
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#4ce2b9",
+        "orthogonal": true
+      }
+    },
+    {
+      "group": "支路 03",
+      "layer": "并联支路",
+      "label": {
+        "anchorId": "label",
+        "text": "P03  泵",
+        "offset": [
+          0.03,
+          1.94,
+          0
+        ]
+      },
+      "id": "P03",
+      "component": "model",
+      "type": "pump",
+      "name": "P03  进水泵",
+      "assetId": "review-pump",
+      "transform": {
+        "p": [
+          -1.32,
+          0,
+          4.5
+        ],
+        "r": [
+          0,
+          180,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bindings": [
+        {
+          "spec": "station-static",
+          "role": "station",
+          "when": {
+            "field": "deviceId",
+            "op": "eq",
+            "value": "P03"
+          }
+        }
+      ]
+    },
+    {
+      "group": "支路 03",
+      "layer": "并联支路",
+      "label": {
+        "anchorId": "label",
+        "text": "V03  阀",
+        "offset": [
+          0.2,
+          0.79,
+          -0.34
+        ]
+      },
+      "id": "V03",
+      "component": "model",
+      "type": "valve",
+      "name": "V03  调节阀",
+      "assetId": "review-valve",
+      "transform": {
+        "p": [
+          1.32,
+          1.26,
+          4.5
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bindings": [
+        {
+          "spec": "station-static",
+          "role": "station",
+          "when": {
+            "field": "deviceId",
+            "op": "eq",
+            "value": "V03"
+          }
+        }
+      ]
+    },
+    {
+      "id": "suction-3",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "进水 03",
+      "group": "支路 03",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          6
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "end": {
+        "twinId": "P03",
+        "anchorId": "inlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            -3.05,
+            0.4400000125169754,
+            -4.5
+          ],
+          [
+            -3.05,
+            0.4400000125169754,
+            -1.5
+          ],
+          [
+            -2.2350000214576724,
+            0.4400000125169754,
+            -1.5
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#2dbaf4",
+        "orthogonal": true
+      }
+    },
+    {
+      "id": "lift-3",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "升压 03",
+      "group": "支路 03",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          6
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "start": {
+        "twinId": "P03",
+        "anchorId": "outlet"
+      },
+      "end": {
+        "twinId": "V03",
+        "anchorId": "inlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            -1.7449999970197678,
+            1.1699999570846558,
+            -1.5
+          ],
+          [
+            -1.7449999970197678,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            0.9000000131130219,
+            1.5799999928474426,
+            -1.5
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#4ce2b9",
+        "orthogonal": true
+      }
+    },
+    {
+      "id": "out-3",
+      "component": "flowpipe",
+      "type": "flowpipe",
+      "name": "汇流 03",
+      "group": "支路 03",
+      "layer": "并联支路",
+      "transform": {
+        "p": [
+          0,
+          0,
+          6
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "start": {
+        "twinId": "V03",
+        "anchorId": "outlet"
+      },
+      "pipe": {
+        "points": [
+          [
+            1.7400000166893006,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            3.05,
+            1.5799999928474426,
+            -1.5
+          ],
+          [
+            3.05,
+            1.5799999928474426,
+            -4.5
+          ]
+        ],
+        "radius": 0.09,
+        "period": 0.62,
+        "speed": 0,
+        "color": "#4ce2b9",
+        "orthogonal": true
+      }
+    },
+    {
+      "id": "flowline",
+      "component": "flowline",
+      "type": "flowline",
+      "name": "进水方向",
+      "layer": "地面标识",
+      "transform": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "line": {
+        "points": [
+          [
+            -6.3,
+            0.016,
+            5.67
+          ],
+          [
+            -0.13,
+            0.016,
+            5.67
+          ]
+        ],
+        "width": 0.16,
+        "period": 0.85,
+        "color": "#2dbaf4",
+        "speed": 0
+      }
+    },
+    {
+      "id": "flowsurface",
+      "component": "flowsurface",
+      "type": "flowsurface",
+      "name": "出水方向",
+      "layer": "地面标识",
+      "transform": {
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "surface": {
+        "points": [
+          [
+            0.13,
+            0.016,
+            5.67
+          ],
+          [
+            6.3,
+            0.016,
+            5.67
+          ]
+        ],
+        "width": 0.23,
+        "period": 0.85,
+        "color": "#4ce2b9",
+        "speed": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "id": "station-static",
+  "name": "泵站 · 静态点位示例",
+  "source": {
+    "type": "log-replay"
+  },
+  "fields": [
+    {
+      "key": "deviceId",
+      "label": "设备编号",
+      "type": "string"
+    },
+    {
+      "key": "flow",
+      "label": "流量",
+      "type": "number",
+      "unit": "m³/h"
+    }
+  ]
+}
