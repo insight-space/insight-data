@@ -2,6 +2,7 @@ models/*
 !models/.gitkeep
 scenes/*
 !scenes/.gitkeep
+.studio/
 dataspecs/*
 !dataspecs/logistics-query/
 *.log
